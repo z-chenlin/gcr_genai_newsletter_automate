@@ -1,0 +1,1 @@
+# gcr_genai_newsletter_automate
